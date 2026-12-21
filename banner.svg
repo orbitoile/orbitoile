@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Alexandre Mizzi, Orbitoile, Lyon">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf6ff"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9efff"/>
+    </linearGradient>
+    <linearGradient id="orbite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f7ac0"/>
+      <stop offset="1" stop-color="#57b6e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#fond)"/>
+  <circle cx="1025" cy="58" r="120" fill="#cdeaff" opacity="0.55"/>
+  <circle cx="108" cy="282" r="92" fill="#d9efff" opacity="0.7"/>
+  <g fill="none" stroke="url(#orbite)" stroke-width="5">
+    <ellipse cx="930" cy="160" rx="150" ry="58" transform="rotate(-18 930 160)"/>
+    <ellipse cx="930" cy="160" rx="150" ry="58" transform="rotate(28 930 160)" opacity="0.55"/>
+  </g>
+  <circle cx="930" cy="160" r="42" fill="#1f7ac0"/>
+  <circle cx="930" cy="160" r="42" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="1048" cy="104" r="13" fill="#57b6e8" stroke="#ffffff" stroke-width="5"/>
+  <circle cx="812" cy="212" r="9" fill="#1f7ac0" stroke="#ffffff" stroke-width="4"/>
+  <text x="84" y="112" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#123a56">Alexandre Mizzi</text>
+  <text x="86" y="170" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#1f7ac0">Orbitoile · Lyon</text>
+  <text x="86" y="222" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#3d5a6e">Création de sites internet depuis 2008</text>
+  <text x="86" y="262" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#3d5a6e">Sites sur mesure · SEO local · GEO</text>
+</svg>

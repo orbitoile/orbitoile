@@ -1,0 +1,48 @@
+<p align="center">
+  <img src="banner.svg" alt="Alexandre Mizzi, Orbitoile, création de sites internet à Lyon" width="100%">
+</p>
+
+<h3 align="center">Création de sites internet à Lyon · SEO local · GEO</h3>
+
+<p align="center">
+  <a href="https://orbitoile.fr">orbitoile.fr</a>
+</p>
+
+Je m'appelle Alexandre Mizzi. Je crée des sites internet depuis 2008.
+
+Avec Orbitoile, à Lyon dans le quartier de Vaise, je construis des sites sur mesure pour les artisans, les commerçants et les indépendants. Des sites simples, rapides et faciles à comprendre. Sans abonnement.
+
+## Ce que je fais
+
+| Domaine | Travail |
+| --- | --- |
+| **Sites internet** | Sites vitrines en HTML, CSS et JavaScript, sites WordPress |
+| **Visibilité locale** | Référencement local, fiche Google, pages pensées pour être trouvées |
+| **GEO** | Contenus structurés pour être cités par les assistants IA |
+| **Performance** | Pages légères, affichage propre sur mobile, chargement rapide |
+
+## Outils
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress,php,github&perline=6" alt="HTML, CSS, JavaScript, WordPress, PHP et GitHub">
+</p>
+
+## Un exemple client
+
+[Sentinelle Investigations](https://sentinelle-investigations.fr)
+
+J'ai conçu et construit ce site pour un cabinet d'investigation privé. Le fondateur a laissé un avis Google de 5 sur 5 pour mon travail. Orbitoile est cité en bas de chaque page du site.
+
+## Formules
+
+Site vitrine à partir de 590 euros.
+Site avec prise de rendez vous à partir de 890 euros.
+Boutique en ligne à partir de 1 190 euros.
+
+Sans abonnement.
+
+## Contact
+
+Alexandre Mizzi
+Orbitoile, Lyon Vaise
+[https://orbitoile.fr](https://orbitoile.fr)
