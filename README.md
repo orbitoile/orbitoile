@@ -33,6 +33,14 @@ Avec Orbitoile, à Lyon dans le quartier de Vaise, je construis des sites sur me
 
 J'ai conçu et construit ce site pour un cabinet d'investigation privé. Le fondateur a laissé un avis Google de 5 sur 5 pour mon travail. Orbitoile est cité en bas de chaque page du site.
 
+## Mon extension gratuite
+
+[Orbitoile : analyse SEO et GEO](https://orbitoile.fr/extension-seo-geo.html)
+
+J'ai créé une extension gratuite pour Chrome et Edge. En un clic, elle contrôle 27 points sur la page ouverte : 18 pour le référencement sur Google et 9 pour la lecture par les assistants IA. Sans compte, sans publicité, et rien n'est envoyé à Orbitoile.
+
+[Installer l'extension depuis le Chrome Web Store](https://chromewebstore.google.com/detail/orbitoile-seo-and-geo-che/fheaidnnlbdjnehpbbloeialafkhgpke)
+
 ## Formules
 
 Site vitrine à partir de 590 euros.
