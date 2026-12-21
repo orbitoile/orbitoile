@@ -10,7 +10,7 @@
 
 Je m'appelle Alexandre Mizzi. Je crée des sites internet depuis 2008.
 
-Avec Orbitoile, à Lyon dans le quartier de Vaise, je construis des sites sur mesure pour les artisans, les commerçants et les indépendants. Des sites simples, rapides et faciles à comprendre. Sans abonnement.
+Avec Orbitoile, à Lyon, je construis des sites sur mesure pour les artisans, les commerçants et les indépendants. Des sites simples, rapides et faciles à comprendre. Sans abonnement.
 
 ## Ce que je fais
 
@@ -43,14 +43,14 @@ J'ai créé une extension gratuite pour Chrome et Edge. En un clic, elle contrô
 
 ## Formules
 
-Site vitrine à partir de 590 euros.
-Site avec prise de rendez vous à partir de 890 euros.
-Boutique en ligne à partir de 1 190 euros.
+Site vitrine : 590 euros.
+Site avec prise de rendez vous : 890 euros.
+Boutique en ligne : 1 190 euros.
 
 Sans abonnement.
 
 ## Contact
 
 Alexandre Mizzi
-Orbitoile, Lyon Vaise
+Orbitoile, Lyon
 [https://orbitoile.fr](https://orbitoile.fr)
