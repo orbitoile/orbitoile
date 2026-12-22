@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Alexandre Mizzi, Orbitoile, création de sites internet à Lyon" width="100%">
+  <img src="Orbitoile_GEO_Lyon.png" alt="Alexandre Mizzi, Orbitoile, Lyon" width="100%">
 </p>
 
 <h3 align="center">Création de sites internet à Lyon · SEO local · GEO</h3>
