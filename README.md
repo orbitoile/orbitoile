@@ -41,6 +41,14 @@ J'ai créé une extension gratuite pour Chrome et Edge. En un clic, elle contrô
 
 [Installer l'extension depuis le Chrome Web Store](https://chromewebstore.google.com/detail/orbitoile-seo-and-geo-che/fheaidnnlbdjnehpbbloeialafkhgpke)
 
+## Mon livre
+
+Je suis l'auteur de « De la position à la citation », un livre sur le GEO qui explique comment les moteurs génératifs choisissent leurs réponses et comment être cité dedans.
+
+Broché : 19,69 euros sur [Amazon.fr](https://www.amazon.fr/dp/B0HX5VFD2R)
+
+Kindle : 12,16 euros sur [Amazon.fr](https://www.amazon.fr/dp/B0HX5DPWWK)
+
 ## Formules
 
 Site vitrine : 590 euros.
