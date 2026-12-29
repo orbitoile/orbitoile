@@ -41,13 +41,17 @@ J'ai créé une extension gratuite pour Chrome et Edge. En un clic, elle contrô
 
 [Installer l'extension depuis le Chrome Web Store](https://chromewebstore.google.com/detail/orbitoile-seo-and-geo-che/fheaidnnlbdjnehpbbloeialafkhgpke)
 
-## Mon livre
+## Mes livres
 
 Je suis l'auteur de « De la position à la citation », un livre sur le GEO qui explique comment les moteurs génératifs choisissent leurs réponses et comment être cité dedans.
 
-Broché : 19,69 euros sur [Amazon.fr](https://www.amazon.fr/dp/B0HX5VFD2R)
+Broché : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HX5VFD2R)
 
-Kindle : 12,16 euros sur [Amazon.fr](https://www.amazon.fr/dp/B0HX5DPWWK)
+Kindle : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HX5DPWWK)
+
+Mon deuxième livre, « 50 astuces GEO pour être cité par les IA », sort le 2 janvier 2027. Il est en précommande Kindle : [voir sur ma page auteur Amazon.fr](https://www.amazon.fr/stores/Alexandre-MIZZI/author/B0HX9BGNBQ)
+
+Page auteur : [Alexandre Mizzi sur Amazon.fr](https://www.amazon.fr/stores/Alexandre-MIZZI/author/B0HX9BGNBQ)
 
 ## Formules
 
