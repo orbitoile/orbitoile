@@ -49,7 +49,11 @@ Broché : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HX5VFD2R)
 
 Kindle : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HX5DPWWK)
 
-Mon deuxième livre, « 50 astuces GEO pour être cité par les IA », est sorti le 2 janvier 2027 : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HXZ2KB8Q)
+Mon deuxième livre, « 50 astuces GEO pour être cité par les IA », est sorti le 2 janvier 2027.
+
+Broché : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HXZ7GQNB)
+
+Kindle : [voir sur Amazon.fr](https://www.amazon.fr/dp/B0HXZ2KB8Q)
 
 Page auteur : [Alexandre Mizzi sur Amazon.fr](https://www.amazon.fr/stores/Alexandre-MIZZI/author/B0HX9BGNBQ)
 
